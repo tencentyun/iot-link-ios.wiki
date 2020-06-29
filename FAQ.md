@@ -31,10 +31,9 @@
 
   app-config.json 需要配置的内容，如下图所示。
   
-  <img src="https://main.qcloudimg.com/raw/a4ac3c516d4382d19727e49a789c0adb/image-20200619200309488.png" style="zoom:67%;" />
-**1、物联网平台**
+  <img src="https://main.qcloudimg.com/raw/a4ac3c516d4382d19727e49a789c0adb/image-20200619200309488.png" style="zoom:67%;" />**1、物联网平台**
 
-  * **TencentIotLinkAppkey** 和 **TencentIotLinkAppSecret** 请使用在[物联网开发平台](https://cloud.tencent.com/product/iotexplorer)创建应用时生成的 **APP Key** 和 **APP Secret**。<u>***App Key 和 App Secret 用于访问应用端 API 时生成签名串，参见[应用端 API 简介](https://cloud.tencent.com/document/product/1081/40773)。签名算法务必在服务端实现，腾讯连连 App 开源版的使用方式仅为演示，请勿将 App Key 和 App Secret 保存在客户端，避免泄露***</u>。
+* **TencentIotLinkAppkey** 和 **TencentIotLinkAppSecret** 请使用在[物联网开发平台](https://cloud.tencent.com/product/iotexplorer)创建应用时生成的 **APP Key** 和 **APP Secret**。<u>***App Key 和 App Secret 用于访问应用端 API 时生成签名串，参见[应用端 API 简介](https://cloud.tencent.com/document/product/1081/40773)。签名算法务必在服务端实现，腾讯连连 App 开源版的使用方式仅为演示，请勿将 App Key 和 App Secret 保存在客户端，避免泄露***</u>。
 
 **2、信鸽（可选）**
 
