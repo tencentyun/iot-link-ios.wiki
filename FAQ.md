@@ -54,9 +54,9 @@
 
 **4、微信授权登录（可选）**
   
->> 腾讯连连开源体验版集成了微信授权登录。    
+* 腾讯连连开源体验版集成了微信授权登录。    
 
->>> 若确认使用自定义的微信授权登录，需要在[微信开放平台](https://open.weixin.qq.com/)注册开发者帐号，创建移动应用，审核通过后，即可获得相应的 AppID 和 AppSecret，[申请步骤](https://developers.weixin.qq.com/doc/oplatform/Mobile_App/WeChat_Login/Development_Guide.html)。
+* 若确认使用自定义的微信授权登录，需要在[微信开放平台](https://open.weixin.qq.com/)注册开发者帐号，创建移动应用，审核通过后，即可获得相应的 AppID 和 AppSecret，[申请步骤](https://developers.weixin.qq.com/doc/oplatform/Mobile_App/WeChat_Login/Development_Guide.html)。
 
   ​    使用微信授权登录还需：
     - 将配置项 **WXAccessAppId** 设置为在微信开放平台申请并获得的 **AppID**；<font color=red>同时请**遵从官方建议**自建微信接入服务器，保证 AppSecret 不被泄露</font>。
@@ -66,6 +66,6 @@
 
 <div align=center><img src="https://main.qcloudimg.com/raw/e67eec45b7861b46f471789e569017e0/image20200628150316.png" alt="image-20200619162858817" style="zoom: 50%;" /></div>
 
->>> 若不使用微信授权登录功能，**WXAccessAppId** 设置为**长度为0字符串**即可。​    
+* 若不使用微信授权登录功能，**WXAccessAppId** 设置为**长度为0字符串**即可。​    
 
 完成上述配置后，依赖 Xcode 的构建，即可在手机上运行。
