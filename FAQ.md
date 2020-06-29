@@ -27,11 +27,12 @@
 
   用户需要根据实际情况调整 **app-config.json** 中的内容，app-config.json 位于项目的/LinkApp/Supporting Files目录，如截图所示位置。
 
-  <div align=center><img src="https://main.qcloudimg.com/raw/9ec816f953a63db89c87dfc854da4544/image20200628162555.png" alt="image-20200619141407513" style="zoom: 67%;" /></div>
+  <img src="https://main.qcloudimg.com/raw/9ec816f953a63db89c87dfc854da4544/image20200628162555.png" alt="image-20200619141407513" style="zoom: 67%;" />
 
   app-config.json 需要配置的内容，如下图所示。
   
-  <div align=center><img src="https://main.qcloudimg.com/raw/a4ac3c516d4382d19727e49a789c0adb/image-20200619200309488.png" style="zoom:67%;" /></div>
+  <img src="https://main.qcloudimg.com/raw/a4ac3c516d4382d19727e49a789c0adb/image-20200619200309488.png" style="zoom:67%;" />
+
 
 **1、物联网平台**
 
