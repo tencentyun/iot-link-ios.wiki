@@ -15,5 +15,5 @@
 
 ## Information
 
-* [第三方定制APP接入指南](https://github.com/tencentyun/iot-link-ios/blob/master/doc/第三方定制APP接入指南.md)
+* [下载安装](https://github.com/tencentyun/iot-link-ios/wiki/下载安装)
 * [Donate](https://github.com/tencentyun/iot-link-ios)
