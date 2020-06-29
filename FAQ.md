@@ -39,7 +39,7 @@
 
 **2、信鸽（可选）**
 
-   腾讯连连开源体验版集成了**信鸽推送**，用于实现消息推送。
+&emsp;&emsp;&emsp;&emsp;腾讯连连开源体验版集成了**信鸽推送**，用于实现消息推送。
 
 * 若确认使用推送功能，需要前往[信鸽推送平台](https://cloud.tencent.com/product/tpns?fromSource=gwzcw.2454256.2454256.2454256&utm_medium=cpc&utm_id=gwzcw.2454256.2454256.2454256)申请获得的 **AccessID** 和 **AccessKey**，[申请步骤](https://cloud.tencent.com/product/tpns/getting-started)。
 * 若不使用推送功能，**XgAccessId** 和 **XgAccessKey**  设置为**长度为0的字符串**即可。
