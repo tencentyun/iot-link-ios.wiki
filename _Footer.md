@@ -1,0 +1,1 @@
+[Document](https://github.com/tencentyun/iot-link-ios/tree/master/doc) - [FAQ](https://github.com/tencentyun/iot-link-ios/blob/master/doc/第三方定制APP常见问题.md)
