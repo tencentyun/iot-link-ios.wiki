@@ -8,7 +8,6 @@
 * [微信登录 API Reference](https://cloud.tencent.com/document/product/1081/40781)
 ## Communication
 
-* [FAQ](https://github.com/tencentyun/iot-link-ios/wiki/FAQ)
 * [Ask a question](http://stackoverflow.com/search?q=tencentyun)
 * [Submit an issue](https://github.com/tencentyun/iot-link-ios/issues/new)
 * [Open a pull request](https://github.com/tencentyun/iot-link-ios/compare)
