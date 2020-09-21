@@ -1,11 +1,10 @@
-# **iOS安装指引：**
+# 安装注意事项：
 
-iOS开源版安装需提供设备udid发给eagleychen
-udid获取方式 http://www.pgyer.com/tools/udid
-⚠️注意事项：iOS公版用的是公司证书，名额有限，暂无法提供实时安装，需要通过产品（v_guowu）要去邀请链接安装testFlight版本
+* iOS开源版安装需提供设备udid发给eagleychen
+* udid获取方式 http://www.pgyer.com/tools/udid
+* iOS公版用的是公司证书，名额有限，暂无法提供实时安装，需要通过产品（v_guowu）要去邀请链接安装testFlight版本
 
-安卓版可以直接安装
-[Android App下载地址](https://github.com/tencentyun/iot-link-android/wiki/%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85)
+* 安卓版可以直接安装[Android App下载地址](https://github.com/tencentyun/iot-link-android/wiki/%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85)
 
 
 # 腾讯连连 iOS App
