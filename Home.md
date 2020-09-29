@@ -15,5 +15,4 @@
 ## Information
 
 * [下载安装](https://github.com/tencentyun/iot-link-ios/wiki/下载安装)
-* [AppStore包上传指引](https://github.com/tencentyun/iot-link-ios/wiki/AppStore包上传指引)
 * [Donate](https://github.com/tencentyun/iot-link-ios)
