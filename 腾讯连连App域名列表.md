@@ -1,5 +1,5 @@
-| 域名/API                                                  | 所属模块               | 对应文件（iOS）             | 对应文件（Android）          |
-| ------------------------------------------------------- | ---------------------- | --------------------------- | ------------------------------------------------------- |
+| 域名/API                           | 所属模块               | 对应文件（iOS）                 | 对应文件（Android）                             |
+| ---------------------------------- | ---------------------- | --------------------------- | --------------------------------------------- |
 | https://iot.cloud.tencent.com/api/studioapp             | 公版/开源版 登录前使用 | TIoTCoreAppEnvironment   | BaseService.kt |
 | https://iot.cloud.tencent.com/api/studioapp/tokenapi    | 公版/开源版 登录后使用 | TIoTCoreAppEnvironment   | BaseService.kt |
 | https://iot.cloud.tencent.com/api/exploreropen/appapi   | OEM版 登录前使用      | TIoTCoreAppEnvironment   | HttpRequest.kt |
