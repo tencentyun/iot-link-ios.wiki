@@ -1,5 +1,5 @@
 
-| 域名/API              | 所属模块              | 对应文件（Android)     | 对应文件（Android)    |
+| 域名/API              | 所属模块              | 对应文件（iOS)     | 对应文件（Android)    |
 | -------------------- | -------------------- | -------------------- | -------------------- |
 | https://iot.cloud.tencent.com/<br/>api/studioapp | 公版/开源版 登录前使用&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | [TIoTCoreAppEnvironment](https://github.com/tencentyun/iot-link-ios/blob/master/Source/LinkSDK/QCFoundation/TIoTCoreAppEnvironment.m) | [BaseService.kt](https://github.com/tencentyun/iot-link-android/blob/master/sdk/src/main/java/com/tencent/iot/explorer/link/core/auth/service/BaseService.kt) |
 | https://iot.cloud.tencent.com/<br/>api/studioapp/tokenapi | 公版/开源版 登录后使用 | [TIoTCoreAppEnvironment](https://github.com/tencentyun/iot-link-ios/blob/master/Source/LinkSDK/QCFoundation/TIoTCoreAppEnvironment.m) | [BaseService.kt](https://github.com/tencentyun/iot-link-android/blob/master/sdk/src/main/java/com/tencent/iot/explorer/link/core/auth/service/BaseService.kt) |
